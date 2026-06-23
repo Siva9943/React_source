@@ -1,0 +1,7 @@
+.show{
+  width: 400px;
+  height: 450px;
+  background-color:lightgrey;
+  border: 2px solid black;
+  border-radius: 20px;
+}

@@ -1,0 +1,173 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  }
+  
+  .container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .card{
+    width: 710px;
+    height: 290px;
+    display: flex;
+    background-color:rgb(146, 245, 130);
+    margin-top: 80px;
+    border-radius: 20px;
+  }
+  
+  .box{
+    width: 90%;
+    text-align: left;
+  }
+  
+  .right-box{
+    display: flex;
+    justify-content: end;
+  }
+  .left-box{
+    display: flex;
+    justify-content: start;
+  }
+  
+  .left{
+    display: flex;
+  }
+  .right{
+    display: flex;
+    flex-direction: row-reverse;
+  }
+  .profile{
+    height: 100%;
+    width: 30%;
+    border-radius: 20px 0 0 20px;
+    position: relative;
+  }
+  
+  .profile-right{
+    position: relative;
+    right: 8px;
+  
+  }
+  
+  .profile-left{
+    position: relative;
+    left: 9px;
+  }
+  .profile img{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    border-radius: 30px;
+    bottom: 20px;
+  }
+  
+  .right-img{
+    position: absolute;
+    bottom: 30px;
+    right:20px
+  }
+  .left-img{
+    position: absolute;
+    bottom: 30px;
+    left:20px
+  }
+  .content{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 20px;
+    padding: 35px;
+    border-radius: 0 20px 20px 0;
+  }
+  .content h1{
+    font-size: 19px;
+  }
+  
+  .content p{
+    font-size: 14px;
+    font-weight: 540;
+    line-height: 25px;
+  }
+  
+  .content button{
+    font-size: 13px;
+    padding: 10px 20px;
+    flex: none;
+    background-color: cadetblue;
+    color: white;
+    border: 3px solid rgb(5, 3, 3);
+    border-radius: 10px;
+
+  }
+  
+  .last{
+    margin-bottom: 100px;
+  }
+  
+  @media only screen and (min-width:1023px) and (max-width:1300px){
+    .box{
+      width: 90%;
+    }
+  }
+  
+  @media only screen and (max-width:1023px){
+    .box{
+      width: 100%;
+    }
+    .right-box{
+      display: flex;
+      justify-content: center;
+    }
+    .left-box{
+      display: flex;
+      justify-content: center;
+    }
+  }
+  @media only screen and (max-width:576px){
+    .left{
+      display: flex;
+      flex-direction: column;
+    }
+    .right{
+      display: flex;
+      flex-direction: column;
+    }
+    .card{
+      width: 80%;
+      height: fit-content;
+      margin: auto;
+      margin-top: 30px;
+      padding: 20px;
+    }
+    .profile{
+      width: 100%;
+    }
+    .profile-left{
+      position: unset;
+    }
+    .profile-right{
+      position: unset;
+    }
+    .content{
+      width: 100%;
+    }
+    .profile img{
+      width: 100%;
+      height: 400px;
+      position: unset;
+      text-align: center;
+      border-radius: 0;
+    }
+    .content{
+      padding: 15px;
+    }
+    .content h1{
+      font-size: 22px;
+    }
+  }

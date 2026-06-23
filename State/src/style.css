@@ -1,0 +1,40 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+}
+.btn{
+    font-size: 45px;
+    font-weight: bold;
+    padding: 10px 20px;
+}
+img{
+    width: 200px;
+    height: 300px;
+}
+.container div:nth-child(2){
+    border: 2px solid black;
+}
+.container div{
+    width: 200px;
+    height: 400px;
+
+}
+.com{
+    border: 2px solid red;
+}
+.active{
+    border: 2px solid black;
+    background-color: blueviolet;
+}
+.deactive{
+    border: 2px solid yellow;
+    background-color: pink;
+}

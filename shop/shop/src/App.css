@@ -1,0 +1,49 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+.container{
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+}
+.div1{
+display: grid;
+gap: 20px 20px;
+grid-template-columns: auto auto ;
+flex-wrap: wrap;
+}
+.product{
+  /* flex-grow: 1; */
+  width: 300px;
+  height: 350px;
+  background-color: yellowgreen;
+  border: 2px solid black;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 3px 3px 5px black;
+  }
+img{
+  box-shadow: 3px 3px 15px black;
+  border: 2px dotted black;
+  padding: 2px;
+  border-radius: 20px;
+  width: 250px;
+  height: 200px;
+}
+button{
+  color:white;
+  border: none;
+  width: 80%;
+  border-radius: 30px;
+  background-color: tomato;
+  padding: 10px;
+  font-size: 15px;
+}
+.span1{
+  padding-right: 60px;
+}
+.span2{
+  padding-left: 50px;
+}

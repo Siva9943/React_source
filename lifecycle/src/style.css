@@ -1,0 +1,11 @@
+.spinner-border{
+    width:100px !important;
+    height:100px !important;
+    position: absolute;
+
+    /* display: none; */
+}
+.Photo{
+    display: relative;
+
+}

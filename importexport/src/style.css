@@ -1,0 +1,35 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+p{
+    color: white;
+}
+h2{
+    color:whitesmoke
+}
+
+.con{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    background-image: url("https://th.bing.com/th/id/OIP.lcnjgm0Srpq11ESCXRM7gQHaEK?rs=1&pid=ImgDetMain");
+    background-size: cover;
+
+}
+.card{
+    text-align: center;
+    border: 4px solid purple;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 10px;
+    
+}
+img{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}

@@ -1,0 +1,57 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+}
+.active{
+    background-image: url("./assets/party.gif");
+}
+.deactive{
+    background-image: none;
+}
+.box{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.hide{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.images img{
+    width: 350px;
+    height: 450px;
+}
+.ice{
+    width: 50px;
+    height: 50px;
+}
+h1{
+    font-size: 55px;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+button{
+    align-self: flex-start;
+    float: left;
+    font-size: 28px;
+    padding: 5px 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

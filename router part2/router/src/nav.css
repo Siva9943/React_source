@@ -1,0 +1,62 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Kablammo", system-ui;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: antiquewhite;
+}
+nav .logo{
+    width: 60%;
+    padding :10px;
+    padding-left: 55px;
+    font-size: 25px;
+}
+nav .links{
+    width: 40%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 22px;
+    animation-name: navbar2;
+    animation-duration: 1s;
+    transition-duration:all 2s;
+}
+@keyframes navbar2 {
+    from{
+        transform: translateY(25px);
+    }
+    to{
+
+    }
+    
+}
+nav h2{
+    animation-name: navbar;
+    animation-duration: 1s;
+    transition-duration:all 2s;
+    font-size: 30px;
+    
+}
+@keyframes navbar {
+    from{
+        transform: translateY(-25px);
+    }
+    to{
+
+    }
+    
+}
+nav .links a{
+    cursor: pointer;
+    font-style: normal;
+    text-decoration: none;
+}
+nav .links a:active{
+    color: red;
+}
+
+

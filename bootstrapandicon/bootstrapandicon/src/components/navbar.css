@@ -1,0 +1,22 @@
+*{
+    padding: 0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+.nav{
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    z-index: 9999;
+}
+.nav div ol{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    list-style: none;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-variant: small-caps;
+}
+@media only screen and (min-width:300px) and (max-width:600px) {
+    
+}
